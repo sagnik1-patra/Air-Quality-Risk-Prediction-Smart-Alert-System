@@ -1,0 +1,8 @@
+batch_size: 32
+epochs: 30
+evaluation:
+  R2_Score: 9.360465268282159e-05
+  RMSE: 35.55671835744687
+features_used:
+- target
+sequence_length: 10

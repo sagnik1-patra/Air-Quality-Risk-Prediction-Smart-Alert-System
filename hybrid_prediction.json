@@ -1,0 +1,10 @@
+{
+    "Hybrid_AIS_CSA": {
+        "Best_Params": {
+            "n_estimators": 206,
+            "max_depth": 149
+        },
+        "RMSE": 1.5617247481638816,
+        "R2": 0.9978334712110992
+    }
+}

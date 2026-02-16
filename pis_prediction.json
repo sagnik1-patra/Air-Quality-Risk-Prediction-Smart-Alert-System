@@ -1,0 +1,10 @@
+{
+    "Hybrid_AIS_PSO": {
+        "Best_Params": {
+            "n_estimators": 204,
+            "max_depth": 13
+        },
+        "RMSE": 1.546777486871941,
+        "R2": 0.997874744425147
+    }
+}
